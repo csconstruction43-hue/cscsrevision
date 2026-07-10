@@ -1,0 +1,3500 @@
+[
+  {
+    "id": "evt_1783698794064_hncd3v",
+    "userId": "user_1783698787092",
+    "type": "ping",
+    "page": "/dashboard",
+    "meta": null,
+    "at": "2026-07-10T15:53:14.064Z"
+  },
+  {
+    "id": "evt_1783698805348_vrlx9i",
+    "userId": "user_1783698787092",
+    "type": "ping",
+    "page": "/study-guide",
+    "meta": null,
+    "at": "2026-07-10T15:53:25.348Z"
+  },
+  {
+    "id": "evt_1783698805371_zeatd0",
+    "userId": "user_1783698787092",
+    "type": "ping",
+    "page": "/plans",
+    "meta": null,
+    "at": "2026-07-10T15:53:25.371Z"
+  },
+  {
+    "id": "evt_1783698807522_0wo2dh",
+    "userId": "user_1783698787092",
+    "type": "ping",
+    "page": "/checkout",
+    "meta": null,
+    "at": "2026-07-10T15:53:27.522Z"
+  },
+  {
+    "id": "evt_1783698810594_bcosq6",
+    "userId": "user_1783698787092",
+    "type": "ping",
+    "page": "/plans",
+    "meta": null,
+    "at": "2026-07-10T15:53:30.594Z"
+  },
+  {
+    "id": "evt_1783698822827_sua2ek",
+    "userId": "user_1783698787092",
+    "type": "ping",
+    "page": "/settings",
+    "meta": null,
+    "at": "2026-07-10T15:53:42.827Z"
+  },
+  {
+    "id": "evt_1783698829472_1ixnm9",
+    "userId": "user_1783698787092",
+    "type": "ping",
+    "page": "/my-mistakes",
+    "meta": null,
+    "at": "2026-07-10T15:53:49.472Z"
+  },
+  {
+    "id": "evt_1783698834185_ymhzvs",
+    "userId": "user_1783698787092",
+    "type": "ping",
+    "page": "/my-library",
+    "meta": null,
+    "at": "2026-07-10T15:53:54.185Z"
+  },
+  {
+    "id": "evt_1783698835199_99jtwp",
+    "userId": "user_1783698787092",
+    "type": "ping",
+    "page": "/quick-review",
+    "meta": null,
+    "at": "2026-07-10T15:53:55.199Z"
+  },
+  {
+    "id": "evt_1783698836957_u3yeiw",
+    "userId": "user_1783698787092",
+    "type": "ping",
+    "page": "/analytics",
+    "meta": null,
+    "at": "2026-07-10T15:53:56.957Z"
+  },
+  {
+    "id": "evt_1783698843944_78k36y",
+    "userId": "user_1783698787092",
+    "type": "ping",
+    "page": "/pricing",
+    "meta": null,
+    "at": "2026-07-10T15:54:03.944Z"
+  },
+  {
+    "id": "evt_1783698851276_drp4vo",
+    "userId": "user_1783698787092",
+    "type": "ping",
+    "page": "/guest-test",
+    "meta": null,
+    "at": "2026-07-10T15:54:11.276Z"
+  },
+  {
+    "id": "evt_1783698866453_8ny1nz",
+    "userId": "user_1783698787092",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T15:54:26.453Z"
+  },
+  {
+    "id": "evt_1783698868508_36c2sa",
+    "userId": "user_1783698787092",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T15:54:28.508Z"
+  },
+  {
+    "id": "evt_1783698992958_nslltg",
+    "userId": "user_1783698992955",
+    "type": "signup",
+    "page": null,
+    "meta": null,
+    "at": "2026-07-10T15:56:32.958Z"
+  },
+  {
+    "id": "evt_1783698993122_moor76",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/dashboard",
+    "meta": null,
+    "at": "2026-07-10T15:56:33.122Z"
+  },
+  {
+    "id": "evt_1783698997388_f1j9gc",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T15:56:37.388Z"
+  },
+  {
+    "id": "evt_1783699000857_s6q01u",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T15:56:40.857Z"
+  },
+  {
+    "id": "evt_1783699000865_iuhosr",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T15:56:40.865Z"
+  },
+  {
+    "id": "evt_1783699010854_3jie1y",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T15:56:50.854Z"
+  },
+  {
+    "id": "evt_1783699015516_yk61bh",
+    "userId": "user_1783698787092",
+    "type": "plan_changed",
+    "page": null,
+    "meta": {
+      "plan": "lifetime",
+      "by": "admin@cscsprep.local"
+    },
+    "at": "2026-07-10T15:56:55.516Z"
+  },
+  {
+    "id": "evt_1783699030861_vp1opl",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T15:57:10.861Z"
+  },
+  {
+    "id": "evt_1783699051849_qfazhi",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T15:57:31.849Z"
+  },
+  {
+    "id": "evt_1783699067445_01sswh",
+    "userId": "user_1783699056275",
+    "type": "plan_changed",
+    "page": null,
+    "meta": {
+      "plan": "weekly",
+      "by": "admin@cscsprep.local"
+    },
+    "at": "2026-07-10T15:57:47.445Z"
+  },
+  {
+    "id": "evt_1783699070865_6yght6",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T15:57:50.865Z"
+  },
+  {
+    "id": "evt_1783699075467_jywakx",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/dashboard",
+    "meta": null,
+    "at": "2026-07-10T15:57:55.467Z"
+  },
+  {
+    "id": "evt_1783699080502_o9uojt",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T15:58:00.502Z"
+  },
+  {
+    "id": "evt_1783699082152_hm8y69",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T15:58:02.152Z"
+  },
+  {
+    "id": "evt_1783699087198_0j1vev",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T15:58:07.198Z"
+  },
+  {
+    "id": "evt_1783699087228_m1sxwh",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T15:58:07.229Z"
+  },
+  {
+    "id": "evt_1783699090874_n8cfr7",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T15:58:10.874Z"
+  },
+  {
+    "id": "evt_1783699107095_vj5cg5",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T15:58:27.095Z"
+  },
+  {
+    "id": "evt_1783699110864_f7n750",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T15:58:30.864Z"
+  },
+  {
+    "id": "evt_1783699127088_00fixt",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T15:58:47.088Z"
+  },
+  {
+    "id": "evt_1783699130856_2rstzb",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T15:58:50.856Z"
+  },
+  {
+    "id": "evt_1783699147088_f7uopl",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T15:59:07.088Z"
+  },
+  {
+    "id": "evt_1783699150867_qarfgn",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T15:59:10.867Z"
+  },
+  {
+    "id": "evt_1783699167092_m6tiil",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T15:59:27.092Z"
+  },
+  {
+    "id": "evt_1783699170852_n6ehyz",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T15:59:30.852Z"
+  },
+  {
+    "id": "evt_1783699187096_hsm4uz",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T15:59:47.096Z"
+  },
+  {
+    "id": "evt_1783699190859_3kks3i",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T15:59:50.859Z"
+  },
+  {
+    "id": "evt_1783699194034_bure8y",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cards",
+    "meta": null,
+    "at": "2026-07-10T15:59:54.035Z"
+  },
+  {
+    "id": "evt_1783699194382_pe5sne",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/blog",
+    "meta": null,
+    "at": "2026-07-10T15:59:54.382Z"
+  },
+  {
+    "id": "evt_1783699195485_vwc6rd",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/study-guide",
+    "meta": null,
+    "at": "2026-07-10T15:59:55.485Z"
+  },
+  {
+    "id": "evt_1783699196654_89pu9m",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/",
+    "meta": null,
+    "at": "2026-07-10T15:59:56.654Z"
+  },
+  {
+    "id": "evt_1783699210860_wj3h2o",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:00:10.860Z"
+  },
+  {
+    "id": "evt_1783699213375_wc11xs",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T16:00:13.375Z"
+  },
+  {
+    "id": "evt_1783699223028_ixhz9q",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/leaderboard",
+    "meta": null,
+    "at": "2026-07-10T16:00:23.028Z"
+  },
+  {
+    "id": "evt_1783699223957_uccngn",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cards",
+    "meta": null,
+    "at": "2026-07-10T16:00:23.957Z"
+  },
+  {
+    "id": "evt_1783699228581_guqy4q",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cards",
+    "meta": null,
+    "at": "2026-07-10T16:00:28.581Z"
+  },
+  {
+    "id": "evt_1783699228590_euzvz7",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cards",
+    "meta": null,
+    "at": "2026-07-10T16:00:28.590Z"
+  },
+  {
+    "id": "evt_1783699230858_66in3o",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:00:30.858Z"
+  },
+  {
+    "id": "evt_1783699231107_v06e2l",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:00:31.107Z"
+  },
+  {
+    "id": "evt_1783699234044_wqkekh",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/study-guide",
+    "meta": null,
+    "at": "2026-07-10T16:00:34.044Z"
+  },
+  {
+    "id": "evt_1783699235454_747eb2",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:00:35.454Z"
+  },
+  {
+    "id": "evt_1783699236472_e4tyq2",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/my-mistakes",
+    "meta": null,
+    "at": "2026-07-10T16:00:36.472Z"
+  },
+  {
+    "id": "evt_1783699250860_8nmx7n",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:00:50.860Z"
+  },
+  {
+    "id": "evt_1783699256476_tlf42a",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/my-mistakes",
+    "meta": null,
+    "at": "2026-07-10T16:00:56.476Z"
+  },
+  {
+    "id": "evt_1783699258615_3tvxce",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/practice",
+    "meta": null,
+    "at": "2026-07-10T16:00:58.615Z"
+  },
+  {
+    "id": "evt_1783699260864_wvbfii",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/my-mistakes",
+    "meta": null,
+    "at": "2026-07-10T16:01:00.864Z"
+  },
+  {
+    "id": "evt_1783699261754_2s8kwa",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/analytics",
+    "meta": null,
+    "at": "2026-07-10T16:01:01.754Z"
+  },
+  {
+    "id": "evt_1783699264335_qayvv2",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/quick-review",
+    "meta": null,
+    "at": "2026-07-10T16:01:04.335Z"
+  },
+  {
+    "id": "evt_1783699270083_k39489",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/my-library",
+    "meta": null,
+    "at": "2026-07-10T16:01:10.083Z"
+  },
+  {
+    "id": "evt_1783699270858_6n0vlp",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:01:10.858Z"
+  },
+  {
+    "id": "evt_1783699271509_hqksjy",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/practice",
+    "meta": null,
+    "at": "2026-07-10T16:01:11.509Z"
+  },
+  {
+    "id": "evt_1783699278705_nljnlj",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/practice",
+    "meta": null,
+    "at": "2026-07-10T16:01:18.705Z"
+  },
+  {
+    "id": "evt_1783699278734_uow2uq",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/practice",
+    "meta": null,
+    "at": "2026-07-10T16:01:18.734Z"
+  },
+  {
+    "id": "evt_1783699281473_tw7a8w",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/",
+    "meta": null,
+    "at": "2026-07-10T16:01:21.473Z"
+  },
+  {
+    "id": "evt_1783699290862_zr02u3",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:01:30.862Z"
+  },
+  {
+    "id": "evt_1783699301476_qtem9z",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/",
+    "meta": null,
+    "at": "2026-07-10T16:01:41.476Z"
+  },
+  {
+    "id": "evt_1783699310863_0h1gd0",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:01:50.863Z"
+  },
+  {
+    "id": "evt_1783699314742_aphk9m",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:01:54.742Z"
+  },
+  {
+    "id": "evt_1783699314756_xv2cai",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:01:54.756Z"
+  },
+  {
+    "id": "evt_1783699320911_7orc1z",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users/user_1783698787092",
+    "meta": null,
+    "at": "2026-07-10T16:02:00.911Z"
+  },
+  {
+    "id": "evt_1783699321845_rion46",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/",
+    "meta": null,
+    "at": "2026-07-10T16:02:01.845Z"
+  },
+  {
+    "id": "evt_1783699326923_aofohm",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:02:06.923Z"
+  },
+  {
+    "id": "evt_1783699341852_w7frgv",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/",
+    "meta": null,
+    "at": "2026-07-10T16:02:21.852Z"
+  },
+  {
+    "id": "evt_1783699346926_pb2okd",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:02:26.926Z"
+  },
+  {
+    "id": "evt_1783699361476_pbfjn5",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/",
+    "meta": null,
+    "at": "2026-07-10T16:02:41.476Z"
+  },
+  {
+    "id": "evt_1783699366216_w9ts93",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:02:46.216Z"
+  },
+  {
+    "id": "evt_1783699367834_7lrnnl",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:02:47.834Z"
+  },
+  {
+    "id": "evt_1783699386846_gnbvdw",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:03:06.846Z"
+  },
+  {
+    "id": "evt_1783699387845_wiv6th",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:03:07.845Z"
+  },
+  {
+    "id": "evt_1783699406849_9a3u4w",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:03:26.849Z"
+  },
+  {
+    "id": "evt_1783699407846_3js34n",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:03:27.846Z"
+  },
+  {
+    "id": "evt_1783699426845_xhajr5",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:03:46.845Z"
+  },
+  {
+    "id": "evt_1783699427835_796bx6",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:03:47.835Z"
+  },
+  {
+    "id": "evt_1783699446841_rasmej",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:04:06.841Z"
+  },
+  {
+    "id": "evt_1783699447838_tsr83s",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:04:07.838Z"
+  },
+  {
+    "id": "evt_1783699467101_scrtgm",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:04:27.101Z"
+  },
+  {
+    "id": "evt_1783699471359_n5tkrp",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:04:31.359Z"
+  },
+  {
+    "id": "evt_1783699486858_9511dx",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:04:46.858Z"
+  },
+  {
+    "id": "evt_1783699487847_2zztuj",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:04:47.847Z"
+  },
+  {
+    "id": "evt_1783699506839_v5qh6g",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:05:06.839Z"
+  },
+  {
+    "id": "evt_1783699507833_vk0iz5",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:05:07.833Z"
+  },
+  {
+    "id": "evt_1783699526846_yvy27f",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:05:26.847Z"
+  },
+  {
+    "id": "evt_1783699527852_u9szcz",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:05:27.852Z"
+  },
+  {
+    "id": "evt_1783699547843_ih2xaw",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:05:47.843Z"
+  },
+  {
+    "id": "evt_1783699582847_5aa081",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:06:22.847Z"
+  },
+  {
+    "id": "evt_1783699582859_0tfsrb",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:06:22.859Z"
+  },
+  {
+    "id": "evt_1783699642873_e5ii83",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:07:22.873Z"
+  },
+  {
+    "id": "evt_1783699642884_y23u5e",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:07:22.884Z"
+  },
+  {
+    "id": "evt_1783699702843_cxxzub",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:08:22.843Z"
+  },
+  {
+    "id": "evt_1783699702853_uz4z49",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:08:22.853Z"
+  },
+  {
+    "id": "evt_1783699762851_7lhbp4",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:09:22.851Z"
+  },
+  {
+    "id": "evt_1783699762871_f0ipe5",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:09:22.871Z"
+  },
+  {
+    "id": "evt_1783699822838_fi1jch",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:10:22.838Z"
+  },
+  {
+    "id": "evt_1783699822849_pwfg3s",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:10:22.849Z"
+  },
+  {
+    "id": "evt_1783699882836_ewuivf",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:11:22.836Z"
+  },
+  {
+    "id": "evt_1783699882848_myj2nf",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:11:22.848Z"
+  },
+  {
+    "id": "evt_1783699942843_thrz1r",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:12:22.843Z"
+  },
+  {
+    "id": "evt_1783699942854_tl5foq",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:12:22.854Z"
+  },
+  {
+    "id": "evt_1783700002852_t0bl9x",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:13:22.852Z"
+  },
+  {
+    "id": "evt_1783700002867_x1eylf",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:13:22.867Z"
+  },
+  {
+    "id": "evt_1783700062845_ym6ly2",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:14:22.845Z"
+  },
+  {
+    "id": "evt_1783700062864_gqdg6t",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:14:22.864Z"
+  },
+  {
+    "id": "evt_1783700122844_6ik879",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:15:22.844Z"
+  },
+  {
+    "id": "evt_1783700122886_xa7f6x",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:15:22.886Z"
+  },
+  {
+    "id": "evt_1783700182848_57mxge",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:16:22.848Z"
+  },
+  {
+    "id": "evt_1783700182863_p8515d",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:16:22.863Z"
+  },
+  {
+    "id": "evt_1783700242844_xdo5eu",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:17:22.844Z"
+  },
+  {
+    "id": "evt_1783700242865_jtjbd0",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:17:22.865Z"
+  },
+  {
+    "id": "evt_1783700302849_ryfjgk",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:18:22.849Z"
+  },
+  {
+    "id": "evt_1783700302855_0n50on",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:18:22.855Z"
+  },
+  {
+    "id": "evt_1783700362841_269gcx",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:19:22.841Z"
+  },
+  {
+    "id": "evt_1783700362851_pdvxlq",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:19:22.851Z"
+  },
+  {
+    "id": "evt_1783700422849_zkm9dd",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:20:22.849Z"
+  },
+  {
+    "id": "evt_1783700422860_4s4bsy",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:20:22.860Z"
+  },
+  {
+    "id": "evt_1783700482847_atwvh0",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:21:22.847Z"
+  },
+  {
+    "id": "evt_1783700482858_ufmm1v",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:21:22.858Z"
+  },
+  {
+    "id": "evt_1783700542844_5vpotc",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:22:22.844Z"
+  },
+  {
+    "id": "evt_1783700542858_57r5m1",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:22:22.858Z"
+  },
+  {
+    "id": "evt_1783700602846_4tlhl5",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:23:22.846Z"
+  },
+  {
+    "id": "evt_1783700602861_c6dhg5",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:23:22.861Z"
+  },
+  {
+    "id": "evt_1783700663056_fgnfox",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:24:23.056Z"
+  },
+  {
+    "id": "evt_1783700663119_4jophi",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:24:23.119Z"
+  },
+  {
+    "id": "evt_1783700722840_0md95j",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:25:22.840Z"
+  },
+  {
+    "id": "evt_1783700722850_eryp8w",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:25:22.850Z"
+  },
+  {
+    "id": "evt_1783700782865_9gyoty",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:26:22.865Z"
+  },
+  {
+    "id": "evt_1783700782877_qpz89m",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:26:22.877Z"
+  },
+  {
+    "id": "evt_1783700842844_e0v0p0",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:27:22.844Z"
+  },
+  {
+    "id": "evt_1783700842859_fto38j",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:27:22.859Z"
+  },
+  {
+    "id": "evt_1783700902879_bvlthz",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:28:22.879Z"
+  },
+  {
+    "id": "evt_1783700902888_vw0wut",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:28:22.888Z"
+  },
+  {
+    "id": "evt_1783700962844_zmtwt5",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:29:22.844Z"
+  },
+  {
+    "id": "evt_1783700962856_ofyk79",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:29:22.856Z"
+  },
+  {
+    "id": "evt_1783701022839_wzjy86",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:30:22.839Z"
+  },
+  {
+    "id": "evt_1783701022888_vh48tv",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:30:22.888Z"
+  },
+  {
+    "id": "evt_1783701082852_1pdsrq",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:31:22.852Z"
+  },
+  {
+    "id": "evt_1783701082890_s7smfr",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:31:22.890Z"
+  },
+  {
+    "id": "evt_1783701142837_fkaj4m",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:32:22.837Z"
+  },
+  {
+    "id": "evt_1783701142857_y485ss",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:32:22.857Z"
+  },
+  {
+    "id": "evt_1783701202842_4hspt2",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:33:22.842Z"
+  },
+  {
+    "id": "evt_1783701202851_jn0njr",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:33:22.851Z"
+  },
+  {
+    "id": "evt_1783701262838_zuav5j",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:34:22.838Z"
+  },
+  {
+    "id": "evt_1783701262848_es2pkl",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:34:22.848Z"
+  },
+  {
+    "id": "evt_1783701322851_ozhhmt",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:35:22.851Z"
+  },
+  {
+    "id": "evt_1783701322863_nf2hmx",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:35:22.863Z"
+  },
+  {
+    "id": "evt_1783701382848_zm2rmp",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:36:22.848Z"
+  },
+  {
+    "id": "evt_1783701382863_b8ygjx",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:36:22.863Z"
+  },
+  {
+    "id": "evt_1783701442854_a0s1jw",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:37:22.854Z"
+  },
+  {
+    "id": "evt_1783701442869_yyz4o2",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:37:22.869Z"
+  },
+  {
+    "id": "evt_1783701502852_i7ngu0",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:38:22.852Z"
+  },
+  {
+    "id": "evt_1783701502862_985y6g",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:38:22.862Z"
+  },
+  {
+    "id": "evt_1783701562854_i27dh1",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:39:22.854Z"
+  },
+  {
+    "id": "evt_1783701562866_u1uhs5",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:39:22.866Z"
+  },
+  {
+    "id": "evt_1783701622845_lhtbv7",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:40:22.845Z"
+  },
+  {
+    "id": "evt_1783701622856_sp4ig6",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:40:22.856Z"
+  },
+  {
+    "id": "evt_1783701682857_l7har3",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:41:22.857Z"
+  },
+  {
+    "id": "evt_1783701682869_1vc6aq",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:41:22.869Z"
+  },
+  {
+    "id": "evt_1783701742863_p0xtrf",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:42:22.863Z"
+  },
+  {
+    "id": "evt_1783701742874_cfy5ra",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:42:22.874Z"
+  },
+  {
+    "id": "evt_1783701800690_bjy0jm",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:43:20.690Z"
+  },
+  {
+    "id": "evt_1783701802851_9afxx5",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:43:22.851Z"
+  },
+  {
+    "id": "evt_1783701807836_5ke25r",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:43:27.836Z"
+  },
+  {
+    "id": "evt_1783701827847_vwlu21",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:43:47.847Z"
+  },
+  {
+    "id": "evt_1783701847845_roy4o2",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:44:07.845Z"
+  },
+  {
+    "id": "evt_1783701862851_4g4v4a",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:44:22.851Z"
+  },
+  {
+    "id": "evt_1783701909327_yerfkk",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:45:09.327Z"
+  },
+  {
+    "id": "evt_1783701913269_gjteg2",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:45:13.269Z"
+  },
+  {
+    "id": "evt_1783701919063_681hf7",
+    "userId": "user_1783699056275",
+    "type": "plan_changed",
+    "page": null,
+    "meta": {
+      "plan": "free",
+      "by": "admin@cscsprep.local"
+    },
+    "at": "2026-07-10T16:45:19.063Z"
+  },
+  {
+    "id": "evt_1783701922849_846xzc",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:45:22.849Z"
+  },
+  {
+    "id": "evt_1783701933274_gtnc64",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:45:33.274Z"
+  },
+  {
+    "id": "evt_1783701935247_kooub2",
+    "userId": "user_1783699056275",
+    "type": "plan_changed",
+    "page": null,
+    "meta": {
+      "plan": "weekly",
+      "by": "admin@cscsprep.local"
+    },
+    "at": "2026-07-10T16:45:35.247Z"
+  },
+  {
+    "id": "evt_1783701953277_izmska",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:45:53.277Z"
+  },
+  {
+    "id": "evt_1783701962733_ukirf8",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/",
+    "meta": null,
+    "at": "2026-07-10T16:46:02.733Z"
+  },
+  {
+    "id": "evt_1783701962742_lgk282",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/",
+    "meta": null,
+    "at": "2026-07-10T16:46:02.742Z"
+  },
+  {
+    "id": "evt_1783701969256_k17vsd",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/pricing",
+    "meta": null,
+    "at": "2026-07-10T16:46:09.256Z"
+  },
+  {
+    "id": "evt_1783701976622_dokowj",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:46:16.622Z"
+  },
+  {
+    "id": "evt_1783701982853_t516fc",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:46:22.853Z"
+  },
+  {
+    "id": "evt_1783701983651_y30j18",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:46:23.651Z"
+  },
+  {
+    "id": "evt_1783701999038_l38whj",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:46:39.038Z"
+  },
+  {
+    "id": "evt_1783701999047_4zygtx",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/dashboard",
+    "meta": null,
+    "at": "2026-07-10T16:46:39.047Z"
+  },
+  {
+    "id": "evt_1783702002264_f7lrf3",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/tests",
+    "meta": null,
+    "at": "2026-07-10T16:46:42.265Z"
+  },
+  {
+    "id": "evt_1783702003669_j38gb2",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:46:43.669Z"
+  },
+  {
+    "id": "evt_1783702009235_na0mtc",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:46:49.235Z"
+  },
+  {
+    "id": "evt_1783702012311_0e5lbe",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:46:52.311Z"
+  },
+  {
+    "id": "evt_1783702023851_xsc07t",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:47:03.851Z"
+  },
+  {
+    "id": "evt_1783702032318_yl2md3",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:47:12.318Z"
+  },
+  {
+    "id": "evt_1783702043845_1z7t3x",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:47:23.846Z"
+  },
+  {
+    "id": "evt_1783702052319_2vhq2c",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:47:32.319Z"
+  },
+  {
+    "id": "evt_1783702063841_rzjbpu",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:47:43.841Z"
+  },
+  {
+    "id": "evt_1783702072316_0grrvl",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:47:52.316Z"
+  },
+  {
+    "id": "evt_1783702083846_vhjzyz",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:48:03.846Z"
+  },
+  {
+    "id": "evt_1783702092314_vyk3gb",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:48:12.314Z"
+  },
+  {
+    "id": "evt_1783702103840_6b2iiz",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:48:23.840Z"
+  },
+  {
+    "id": "evt_1783702112308_knbkt2",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:48:32.308Z"
+  },
+  {
+    "id": "evt_1783702123851_mw441x",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:48:43.851Z"
+  },
+  {
+    "id": "evt_1783702132318_8o7l6e",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:48:52.318Z"
+  },
+  {
+    "id": "evt_1783702152314_uz65q9",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:49:12.314Z"
+  },
+  {
+    "id": "evt_1783702162850_bvlad4",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:49:22.850Z"
+  },
+  {
+    "id": "evt_1783702172317_655t07",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:49:32.317Z"
+  },
+  {
+    "id": "evt_1783702192317_it0vf5",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:49:52.317Z"
+  },
+  {
+    "id": "evt_1783702212317_5kk99x",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:50:12.317Z"
+  },
+  {
+    "id": "evt_1783702222848_2785qr",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:50:22.848Z"
+  },
+  {
+    "id": "evt_1783702232318_uxq25h",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:50:32.318Z"
+  },
+  {
+    "id": "evt_1783702252309_2yvusc",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:50:52.309Z"
+  },
+  {
+    "id": "evt_1783702272318_8zekpv",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:51:12.318Z"
+  },
+  {
+    "id": "evt_1783702282855_19lbo6",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:51:22.855Z"
+  },
+  {
+    "id": "evt_1783702292318_cwji4a",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:51:32.318Z"
+  },
+  {
+    "id": "evt_1783702312321_899t7o",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:51:52.321Z"
+  },
+  {
+    "id": "evt_1783702332312_mwjw0v",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:52:12.312Z"
+  },
+  {
+    "id": "evt_1783702343965_lhs5nr",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:52:23.965Z"
+  },
+  {
+    "id": "evt_1783702352314_ipi3fd",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:52:32.314Z"
+  },
+  {
+    "id": "evt_1783702372323_jskqi7",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:52:52.323Z"
+  },
+  {
+    "id": "evt_1783702392320_44pole",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:53:12.320Z"
+  },
+  {
+    "id": "evt_1783702402860_z5n1i7",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:53:22.860Z"
+  },
+  {
+    "id": "evt_1783702412313_pkbyqn",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:53:32.313Z"
+  },
+  {
+    "id": "evt_1783702431001_r5fc1j",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:53:51.001Z"
+  },
+  {
+    "id": "evt_1783702450995_o4qdmi",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:54:10.995Z"
+  },
+  {
+    "id": "evt_1783702461515_nuzyrx",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:54:21.515Z"
+  },
+  {
+    "id": "evt_1783702470987_vn3jfh",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:54:30.987Z"
+  },
+  {
+    "id": "evt_1783702490982_6owjte",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:54:50.982Z"
+  },
+  {
+    "id": "evt_1783702510979_pe3fnk",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:55:10.979Z"
+  },
+  {
+    "id": "evt_1783702521516_4r6e5s",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:55:21.516Z"
+  },
+  {
+    "id": "evt_1783702530997_lix9c5",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:55:30.997Z"
+  },
+  {
+    "id": "evt_1783702550996_xdtw7s",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:55:50.996Z"
+  },
+  {
+    "id": "evt_1783702571000_k166r3",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:56:11.000Z"
+  },
+  {
+    "id": "evt_1783702581521_m93fdq",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:56:21.521Z"
+  },
+  {
+    "id": "evt_1783702590985_oh3kh5",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:56:30.985Z"
+  },
+  {
+    "id": "evt_1783702610997_rznbat",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:56:50.997Z"
+  },
+  {
+    "id": "evt_1783702630984_x1jgad",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:57:10.984Z"
+  },
+  {
+    "id": "evt_1783702641517_osbdna",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:57:21.517Z"
+  },
+  {
+    "id": "evt_1783702650985_j42ky3",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:57:30.985Z"
+  },
+  {
+    "id": "evt_1783702670980_k0wxiy",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:57:50.980Z"
+  },
+  {
+    "id": "evt_1783702690976_p8otlp",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:58:10.976Z"
+  },
+  {
+    "id": "evt_1783702702299_cl2pju",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:58:22.299Z"
+  },
+  {
+    "id": "evt_1783702710988_cf0yrr",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:58:30.988Z"
+  },
+  {
+    "id": "evt_1783702730982_hixkr0",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:58:50.982Z"
+  },
+  {
+    "id": "evt_1783702750983_2u68zk",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:59:10.983Z"
+  },
+  {
+    "id": "evt_1783702761514_gqqj9g",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T16:59:21.514Z"
+  },
+  {
+    "id": "evt_1783702770974_51qopg",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:59:30.974Z"
+  },
+  {
+    "id": "evt_1783702790995_v4zqp0",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T16:59:50.995Z"
+  },
+  {
+    "id": "evt_1783702810980_vubmmv",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:00:10.980Z"
+  },
+  {
+    "id": "evt_1783702821518_sykrr5",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:00:21.518Z"
+  },
+  {
+    "id": "evt_1783702830985_hcdcml",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:00:30.986Z"
+  },
+  {
+    "id": "evt_1783702850999_2gbo63",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:00:50.999Z"
+  },
+  {
+    "id": "evt_1783702870983_1zmdkh",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:01:10.983Z"
+  },
+  {
+    "id": "evt_1783702881519_pml5wl",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:01:21.519Z"
+  },
+  {
+    "id": "evt_1783702890977_gfk6v0",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:01:30.977Z"
+  },
+  {
+    "id": "evt_1783702910990_2dzw2g",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:01:50.990Z"
+  },
+  {
+    "id": "evt_1783702930984_zl2zij",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:02:10.984Z"
+  },
+  {
+    "id": "evt_1783702941522_nv5zpy",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:02:21.522Z"
+  },
+  {
+    "id": "evt_1783702951000_3arluv",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:02:31.000Z"
+  },
+  {
+    "id": "evt_1783702970985_1che7n",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:02:50.985Z"
+  },
+  {
+    "id": "evt_1783702990974_xq6ulr",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:03:10.974Z"
+  },
+  {
+    "id": "evt_1783703001516_whq07t",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:03:21.516Z"
+  },
+  {
+    "id": "evt_1783703010982_kuti7s",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:03:30.982Z"
+  },
+  {
+    "id": "evt_1783703030975_lcbvgu",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:03:50.975Z"
+  },
+  {
+    "id": "evt_1783703050986_a8u1le",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:04:10.986Z"
+  },
+  {
+    "id": "evt_1783703061541_ionkb5",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:04:21.541Z"
+  },
+  {
+    "id": "evt_1783703070985_rjx14j",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:04:30.985Z"
+  },
+  {
+    "id": "evt_1783703090983_znqptt",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:04:50.983Z"
+  },
+  {
+    "id": "evt_1783703110987_eg6wuj",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/cscs-green-card-mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:05:10.987Z"
+  },
+  {
+    "id": "evt_1783703121518_csbt84",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:05:21.518Z"
+  },
+  {
+    "id": "evt_1783703130826_bbnfrc",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/dashboard",
+    "meta": null,
+    "at": "2026-07-10T17:05:30.826Z"
+  },
+  {
+    "id": "evt_1783703138301_nqb1ho",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:05:38.301Z"
+  },
+  {
+    "id": "evt_1783703143507_1hjcna",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:05:43.507Z"
+  },
+  {
+    "id": "evt_1783703147515_rgwddl",
+    "userId": "user_1783698787092",
+    "type": "plan_changed",
+    "page": null,
+    "meta": {
+      "plan": "weekly",
+      "by": "admin@cscsprep.local"
+    },
+    "at": "2026-07-10T17:05:47.515Z"
+  },
+  {
+    "id": "evt_1783703158505_yue98g",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:05:58.505Z"
+  },
+  {
+    "id": "evt_1783703162510_dx3u5d",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:06:02.510Z"
+  },
+  {
+    "id": "evt_1783703178502_yp8txo",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:06:18.502Z"
+  },
+  {
+    "id": "evt_1783703182819_ybmlfd",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:06:22.819Z"
+  },
+  {
+    "id": "evt_1783703198516_ghlak9",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:06:38.516Z"
+  },
+  {
+    "id": "evt_1783703202509_vtez5x",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:06:42.509Z"
+  },
+  {
+    "id": "evt_1783703213602_1m7yfb",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/dashboard",
+    "meta": null,
+    "at": "2026-07-10T17:06:53.602Z"
+  },
+  {
+    "id": "evt_1783703218510_e736kz",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:06:58.510Z"
+  },
+  {
+    "id": "evt_1783703220630_anws01",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/study-guide",
+    "meta": null,
+    "at": "2026-07-10T17:07:00.630Z"
+  },
+  {
+    "id": "evt_1783703220721_aryts3",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/plans",
+    "meta": null,
+    "at": "2026-07-10T17:07:00.721Z"
+  },
+  {
+    "id": "evt_1783703222573_jcf8w6",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:07:02.573Z"
+  },
+  {
+    "id": "evt_1783703238510_i43tgf",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:07:18.510Z"
+  },
+  {
+    "id": "evt_1783703238968_gkibtx",
+    "userId": "user_1783703209501",
+    "type": "plan_changed",
+    "page": null,
+    "meta": {
+      "plan": "weekly",
+      "by": "admin@cscsprep.local"
+    },
+    "at": "2026-07-10T17:07:18.968Z"
+  },
+  {
+    "id": "evt_1783703240759_my89l9",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/plans",
+    "meta": null,
+    "at": "2026-07-10T17:07:20.759Z"
+  },
+  {
+    "id": "evt_1783703242508_2s26m5",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:07:22.508Z"
+  },
+  {
+    "id": "evt_1783703243942_xi01px",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/dashboard",
+    "meta": null,
+    "at": "2026-07-10T17:07:23.942Z"
+  },
+  {
+    "id": "evt_1783703246270_r2xjqe",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/dashboard",
+    "meta": null,
+    "at": "2026-07-10T17:07:26.270Z"
+  },
+  {
+    "id": "evt_1783703246283_s9a665",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/dashboard",
+    "meta": null,
+    "at": "2026-07-10T17:07:26.283Z"
+  },
+  {
+    "id": "evt_1783703248381_k2mbs2",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/study-guide",
+    "meta": null,
+    "at": "2026-07-10T17:07:28.381Z"
+  },
+  {
+    "id": "evt_1783703258516_dtf64f",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:07:38.516Z"
+  },
+  {
+    "id": "evt_1783703262505_fbcjmd",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:07:42.505Z"
+  },
+  {
+    "id": "evt_1783703267340_qef0sk",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/dashboard",
+    "meta": null,
+    "at": "2026-07-10T17:07:47.340Z"
+  },
+  {
+    "id": "evt_1783703271109_x6ljtq",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:07:51.109Z"
+  },
+  {
+    "id": "evt_1783703274557_b9pp1k",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-managers-and-professionals-test",
+    "meta": null,
+    "at": "2026-07-10T17:07:54.557Z"
+  },
+  {
+    "id": "evt_1783703278509_s276qg",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:07:58.509Z"
+  },
+  {
+    "id": "evt_1783703282503_4p20nn",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:08:02.503Z"
+  },
+  {
+    "id": "evt_1783703294554_qgea0k",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-managers-and-professionals-test",
+    "meta": null,
+    "at": "2026-07-10T17:08:14.554Z"
+  },
+  {
+    "id": "evt_1783703298504_nvlxk0",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:08:18.504Z"
+  },
+  {
+    "id": "evt_1783703314562_m1ayi3",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-managers-and-professionals-test",
+    "meta": null,
+    "at": "2026-07-10T17:08:34.562Z"
+  },
+  {
+    "id": "evt_1783703319171_dx2gw7",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:08:39.171Z"
+  },
+  {
+    "id": "evt_1783703319184_cn1bgy",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:08:39.184Z"
+  },
+  {
+    "id": "evt_1783703322508_sj5cln",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:08:42.508Z"
+  },
+  {
+    "id": "evt_1783703326082_ee3lig",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/pricing",
+    "meta": null,
+    "at": "2026-07-10T17:08:46.082Z"
+  },
+  {
+    "id": "evt_1783703328833_ir9ioo",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/settings",
+    "meta": null,
+    "at": "2026-07-10T17:08:48.833Z"
+  },
+  {
+    "id": "evt_1783703335259_ipfini",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:08:55.259Z"
+  },
+  {
+    "id": "evt_1783703338507_e6byug",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:08:58.507Z"
+  },
+  {
+    "id": "evt_1783703338848_x2istt",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:08:58.848Z"
+  },
+  {
+    "id": "evt_1783703342505_qer06g",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:09:02.506Z"
+  },
+  {
+    "id": "evt_1783703356201_kwtzsh",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/dashboard",
+    "meta": null,
+    "at": "2026-07-10T17:09:16.201Z"
+  },
+  {
+    "id": "evt_1783703358506_ddyldt",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:09:18.506Z"
+  },
+  {
+    "id": "evt_1783703362511_dduybc",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:09:22.511Z"
+  },
+  {
+    "id": "evt_1783703363642_8ltf7x",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/study-guide",
+    "meta": null,
+    "at": "2026-07-10T17:09:23.642Z"
+  },
+  {
+    "id": "evt_1783703368261_nu6ll8",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/dashboard",
+    "meta": null,
+    "at": "2026-07-10T17:09:28.261Z"
+  },
+  {
+    "id": "evt_1783703369311_aq7gar",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:09:29.311Z"
+  },
+  {
+    "id": "evt_1783703372914_k7magq",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/dashboard",
+    "meta": null,
+    "at": "2026-07-10T17:09:32.914Z"
+  },
+  {
+    "id": "evt_1783703374578_crpwwl",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/my-mistakes",
+    "meta": null,
+    "at": "2026-07-10T17:09:34.578Z"
+  },
+  {
+    "id": "evt_1783703378511_yt7ovv",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:09:38.511Z"
+  },
+  {
+    "id": "evt_1783703393988_9dgcgb",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/my-library",
+    "meta": null,
+    "at": "2026-07-10T17:09:53.988Z"
+  },
+  {
+    "id": "evt_1783703402077_sz6my5",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/quick-review",
+    "meta": null,
+    "at": "2026-07-10T17:10:02.077Z"
+  },
+  {
+    "id": "evt_1783703403419_oxhmj8",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/analytics",
+    "meta": null,
+    "at": "2026-07-10T17:10:03.419Z"
+  },
+  {
+    "id": "evt_1783703405637_gugw3l",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/pricing",
+    "meta": null,
+    "at": "2026-07-10T17:10:05.637Z"
+  },
+  {
+    "id": "evt_1783703421508_kanoov",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:10:21.508Z"
+  },
+  {
+    "id": "evt_1783703421535_y5q7jm",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:10:21.535Z"
+  },
+  {
+    "id": "evt_1783703425638_fbik6d",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/pricing",
+    "meta": null,
+    "at": "2026-07-10T17:10:25.638Z"
+  },
+  {
+    "id": "evt_1783703433393_mx8pbr",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/dashboard",
+    "meta": null,
+    "at": "2026-07-10T17:10:33.393Z"
+  },
+  {
+    "id": "evt_1783703435391_av1y47",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/study-guide",
+    "meta": null,
+    "at": "2026-07-10T17:10:35.391Z"
+  },
+  {
+    "id": "evt_1783703437688_xpmsei",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/",
+    "meta": null,
+    "at": "2026-07-10T17:10:37.688Z"
+  },
+  {
+    "id": "evt_1783703455730_2uo8f8",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:10:55.730Z"
+  },
+  {
+    "id": "evt_1783703475722_tssj5u",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:11:15.722Z"
+  },
+  {
+    "id": "evt_1783703479459_gx5pdg",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/",
+    "meta": null,
+    "at": "2026-07-10T17:11:19.459Z"
+  },
+  {
+    "id": "evt_1783703480401_7kdinv",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:11:20.401Z"
+  },
+  {
+    "id": "evt_1783703481514_9azm2p",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:11:21.514Z"
+  },
+  {
+    "id": "evt_1783703481525_zxcpfq",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:11:21.525Z"
+  },
+  {
+    "id": "evt_1783703500398_nxegr4",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:11:40.398Z"
+  },
+  {
+    "id": "evt_1783703518295_9zdi4g",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:11:58.295Z"
+  },
+  {
+    "id": "evt_1783703518311_znfk1j",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:11:58.311Z"
+  },
+  {
+    "id": "evt_1783703520508_rijal7",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:12:00.508Z"
+  },
+  {
+    "id": "evt_1783703522513_u3t7ti",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:12:02.513Z"
+  },
+  {
+    "id": "evt_1783703538511_3rgkm9",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:12:18.511Z"
+  },
+  {
+    "id": "evt_1783703540507_qf3jqo",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:12:20.507Z"
+  },
+  {
+    "id": "evt_1783703542504_0d5cy4",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:12:22.504Z"
+  },
+  {
+    "id": "evt_1783703558510_s9z4w4",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:12:38.510Z"
+  },
+  {
+    "id": "evt_1783703560513_euekoi",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:12:40.513Z"
+  },
+  {
+    "id": "evt_1783703562506_zdnjt2",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:12:42.506Z"
+  },
+  {
+    "id": "evt_1783703578516_kamgkp",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:12:58.516Z"
+  },
+  {
+    "id": "evt_1783703580512_dmrari",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:13:00.512Z"
+  },
+  {
+    "id": "evt_1783703600500_licvky",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:13:20.500Z"
+  },
+  {
+    "id": "evt_1783703601518_hf4v05",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:13:21.518Z"
+  },
+  {
+    "id": "evt_1783703601528_e8e8hk",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:13:21.528Z"
+  },
+  {
+    "id": "evt_1783703637505_zkx5qi",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:13:57.505Z"
+  },
+  {
+    "id": "evt_1783703661511_doo3jk",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:14:21.511Z"
+  },
+  {
+    "id": "evt_1783703661519_p0eido",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:14:21.519Z"
+  },
+  {
+    "id": "evt_1783703661530_e4loza",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:14:21.530Z"
+  },
+  {
+    "id": "evt_1783703714688_iwcac8",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:15:14.688Z"
+  },
+  {
+    "id": "evt_1783703714842_4s6bto",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:15:14.842Z"
+  },
+  {
+    "id": "evt_1783703720389_tds52w",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:15:20.389Z"
+  },
+  {
+    "id": "evt_1783703721524_ya6y20",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:15:21.524Z"
+  },
+  {
+    "id": "evt_1783703722341_xmlbil",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:15:22.341Z"
+  },
+  {
+    "id": "evt_1783703740390_qmgn4y",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:15:40.390Z"
+  },
+  {
+    "id": "evt_1783703742342_wa9uve",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:15:42.343Z"
+  },
+  {
+    "id": "evt_1783703760398_cst0ry",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:16:00.399Z"
+  },
+  {
+    "id": "evt_1783703762337_4yo3w1",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:16:02.337Z"
+  },
+  {
+    "id": "evt_1783703780390_69v3tg",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:16:20.390Z"
+  },
+  {
+    "id": "evt_1783703781519_q4g1f1",
+    "userId": "user_1783699056275",
+    "type": "ping",
+    "page": "/mock-test",
+    "meta": null,
+    "at": "2026-07-10T17:16:21.519Z"
+  },
+  {
+    "id": "evt_1783703782356_8aakd0",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:16:22.356Z"
+  },
+  {
+    "id": "evt_1783703800516_vd3u4a",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:16:40.516Z"
+  },
+  {
+    "id": "evt_1783703802507_empomf",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:16:42.507Z"
+  },
+  {
+    "id": "evt_1783703820520_m1a0e3",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:17:00.520Z"
+  },
+  {
+    "id": "evt_1783703822537_8uvn9t",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:17:02.537Z"
+  },
+  {
+    "id": "evt_1783703840519_fwbq5e",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:17:20.519Z"
+  },
+  {
+    "id": "evt_1783703842508_echa6p",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:17:22.508Z"
+  },
+  {
+    "id": "evt_1783703860514_datik8",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:17:40.514Z"
+  },
+  {
+    "id": "evt_1783703862510_l2wzv5",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:17:42.510Z"
+  },
+  {
+    "id": "evt_1783703880513_8b5won",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:18:00.513Z"
+  },
+  {
+    "id": "evt_1783703882508_4hdu04",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:18:02.508Z"
+  },
+  {
+    "id": "evt_1783703900390_k9nf8a",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:18:20.390Z"
+  },
+  {
+    "id": "evt_1783703902344_iyqmdx",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:18:22.344Z"
+  },
+  {
+    "id": "evt_1783703920503_en0wo0",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:18:40.503Z"
+  },
+  {
+    "id": "evt_1783703922509_nl002c",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:18:42.509Z"
+  },
+  {
+    "id": "evt_1783703940514_eb4chz",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:19:00.514Z"
+  },
+  {
+    "id": "evt_1783703942515_r6i2b1",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:19:02.515Z"
+  },
+  {
+    "id": "evt_1783703960503_h9f9br",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:19:20.503Z"
+  },
+  {
+    "id": "evt_1783703962508_6medla",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:19:22.508Z"
+  },
+  {
+    "id": "evt_1783703980401_k7us3h",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:19:40.401Z"
+  },
+  {
+    "id": "evt_1783703982340_ufxr22",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:19:42.340Z"
+  },
+  {
+    "id": "evt_1783704000390_einxty",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:20:00.391Z"
+  },
+  {
+    "id": "evt_1783704002345_3pmq9f",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:20:02.345Z"
+  },
+  {
+    "id": "evt_1783704020390_oydrjt",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:20:20.390Z"
+  },
+  {
+    "id": "evt_1783704022511_3wuem4",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:20:22.511Z"
+  },
+  {
+    "id": "evt_1783704040509_lpaiob",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:20:40.509Z"
+  },
+  {
+    "id": "evt_1783704042501_rqqnc9",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:20:42.501Z"
+  },
+  {
+    "id": "evt_1783704060508_faidjc",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:21:00.508Z"
+  },
+  {
+    "id": "evt_1783704062510_v2sc95",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:21:02.510Z"
+  },
+  {
+    "id": "evt_1783704080517_ufy2gg",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:21:20.517Z"
+  },
+  {
+    "id": "evt_1783704082515_wesg3v",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:21:22.515Z"
+  },
+  {
+    "id": "evt_1783704100504_b3jxiz",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:21:40.504Z"
+  },
+  {
+    "id": "evt_1783704102507_9v5ixa",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:21:42.507Z"
+  },
+  {
+    "id": "evt_1783704120509_d6zccz",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:22:00.509Z"
+  },
+  {
+    "id": "evt_1783704122507_vp3u6m",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:22:02.507Z"
+  },
+  {
+    "id": "evt_1783704140509_24k4uk",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:22:20.509Z"
+  },
+  {
+    "id": "evt_1783704142507_0zl6lp",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:22:22.507Z"
+  },
+  {
+    "id": "evt_1783704201521_cx1yg5",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:23:21.521Z"
+  },
+  {
+    "id": "evt_1783704201534_0khcep",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:23:21.534Z"
+  },
+  {
+    "id": "evt_1783704233242_f566c0",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:23:53.242Z"
+  },
+  {
+    "id": "evt_1783704233310_ulafxg",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:23:53.310Z"
+  },
+  {
+    "id": "evt_1783704240502_91x370",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:24:00.502Z"
+  },
+  {
+    "id": "evt_1783704242506_dbi69f",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:24:02.506Z"
+  },
+  {
+    "id": "evt_1783704260507_it9b37",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:24:20.507Z"
+  },
+  {
+    "id": "evt_1783704262424_4uth4s",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:24:22.424Z"
+  },
+  {
+    "id": "evt_1783704280511_9niy60",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:24:40.511Z"
+  },
+  {
+    "id": "evt_1783704282513_eiju10",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:24:42.513Z"
+  },
+  {
+    "id": "evt_1783704300400_d5din7",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:25:00.400Z"
+  },
+  {
+    "id": "evt_1783704302355_2n0gii",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:25:02.355Z"
+  },
+  {
+    "id": "evt_1783704320512_l7gjqn",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:25:20.512Z"
+  },
+  {
+    "id": "evt_1783704322518_hsaebn",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:25:22.518Z"
+  },
+  {
+    "id": "evt_1783704340525_2r01ib",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:25:40.525Z"
+  },
+  {
+    "id": "evt_1783704342517_0mbubk",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:25:42.517Z"
+  },
+  {
+    "id": "evt_1783704360524_dm4nxg",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:26:00.524Z"
+  },
+  {
+    "id": "evt_1783704362511_ay40il",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:26:02.511Z"
+  },
+  {
+    "id": "evt_1783704380394_32a2fy",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:26:20.394Z"
+  },
+  {
+    "id": "evt_1783704382349_f64zjo",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:26:22.349Z"
+  },
+  {
+    "id": "evt_1783704400400_pjo89r",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:26:40.400Z"
+  },
+  {
+    "id": "evt_1783704402343_03vefm",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:26:42.343Z"
+  },
+  {
+    "id": "evt_1783704420413_1263qe",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:27:00.413Z"
+  },
+  {
+    "id": "evt_1783704422353_5qp96f",
+    "userId": "user_1783698992955",
+    "type": "ping",
+    "page": "/admin/users",
+    "meta": null,
+    "at": "2026-07-10T17:27:02.353Z"
+  },
+  {
+    "id": "evt_1783704440527_ky18jf",
+    "userId": "user_1783703209501",
+    "type": "ping",
+    "page": "/cscs-supervisor-test",
+    "meta": null,
+    "at": "2026-07-10T17:27:20.527Z"
+  }
+]
